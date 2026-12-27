@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Video"
+  short_description: "Brief, review and resume a video without losing decisions"
+  default_prompt: "Use $astra-video to turn my idea into a brief. Ask what is missing and wait before production."

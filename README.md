@@ -6,6 +6,16 @@
 
 <img src="assets/workflow.png" width="100%" alt="GPT-6.3 Astra in T3 Code plans the shot and writes Blender Python. Blender handles the scene and animation. A Higgsfield GPU runs Cycles. FFmpeg combines frames and sound.">
 
+## Start with a brief
+
+**[Astra Video skill](.agents/skills/astra-video/SKILL.md)** &nbsp; · &nbsp; [How it works](WORKFLOW.md) &nbsp; · &nbsp; [Инструкция на русском](WORKFLOW.ru.md)
+
+Have an idea but no shot list yet? Open this repository in your coding workspace and try this in a fresh chat.
+
+> $astra-video I'd like to make a short film about a night train. Ask me what's missing and recommend a direction. Just the brief for now.
+
+The skill keeps the original brief, revisions and decisions together across chats. When you already have a shot in mind, use the Blender prompt below.
+
 ## Try it with your own idea
 
 Fill in the three brackets and give this brief to **GPT-6.3 Astra** in [T3 Code](https://t3.codes/) or your coding workspace.

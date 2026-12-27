@@ -6,7 +6,7 @@ Make a moving Blender shot that goes from grey clay to wireframe, colour and fin
 
 [Install](#1-install-the-tools) · [Check Blender](#3-check-blender) · [Copy the prompt](#4-build-your-first-shot) · [Cloud GPU](#5-optional-higgsfield-gpu) · [Export](#6-export-the-mp4)
 
-**What you're getting.** This repo contains the guide, reusable prompts, timing and stills. The working folder comes from [Astra 3D Studio by 0xCodez](https://github.com/0xCodez/astra-3d-studio). You'll create your own editable Blender scene. Whitevale’s original scenes are not included.
+**What you're getting.** This repo contains the [Astra Video skill](WORKFLOW.md), guide, reusable prompts, timing and stills. You can [plan a shot](WORKFLOW.md#use-it-in-your-workspace) before installing Blender. The working folder comes from [Astra 3D Studio by 0xCodez](https://github.com/0xCodez/astra-3d-studio). You'll create your own editable Blender scene. Whitevale’s original scenes are not included.
 
 ## 1. Install the tools
 

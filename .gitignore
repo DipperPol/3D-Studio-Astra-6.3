@@ -1,0 +1,10 @@
+# Private working files
+/work/
+/renders/
+video-log/
+VIDEO.md
+VIDEO.md.*.tmp
+decision.json
+.env
+.env.*
+.DS_Store
