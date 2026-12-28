@@ -1,6 +1,6 @@
 <img src="assets/cover.png" width="100%" alt="3D Studio, Astra 6.3 by DipperPol. An astronaut above a planet, a red tram at midnight and a traveller in a high meadow.">
 
-[**Get started**](#start-with-a-voice-note) &nbsp; · &nbsp; [Three films](#three-films) &nbsp; · &nbsp; [Copy the brief](#try-it-with-your-own-idea) &nbsp; · &nbsp; [Mac & Windows setup](INSTALL.md) &nbsp; · &nbsp; [Full workflow](WORKFLOW.md)
+[**Get started**](#start-with-a-voice-note) &nbsp; · &nbsp; [Three films](#three-films) &nbsp; · &nbsp; [Chrome for Blender](#chrome-for-blender) &nbsp; · &nbsp; [Copy the brief](#try-it-with-your-own-idea) &nbsp; · &nbsp; [Mac & Windows setup](INSTALL.md) &nbsp; · &nbsp; [Full workflow](WORKFLOW.md)
 
 **Describe a scene. See the hardest two seconds first.** I use the [Astra Video skill](.agents/skills/astra-video) to turn a voice note into a shot plan, test the action in Blender and finish the film with sound.
 
@@ -37,6 +37,23 @@ Astra asks up to three questions, skipping what you already covered. If you have
 **Optional review.** Astra can run the whole workflow. On [Tetherfall](#tetherfall), Claude Opus also checked how the rescue would work. [Who does what](.agents/skills/astra-video/references/team.md)
 
 **Already using [Astra 3D Studio by 0xCodez](https://github.com/0xCodez/astra-3d-studio)?** Copy the [astra-video folder](.agents/skills/astra-video) into the studio's `.agents/skills/` directory and start a fresh chat. The [setup guide](INSTALL.md) covers a local five-second shot from scratch.
+
+## Chrome for Blender
+
+**What makes a polished watch look like metal?** As the watch turns, a bright strip of sky should travel across its edge. Check the same moment in clay, wireframe and polished metal. If the highlight hides a seam, you can turn down diffraction and grain on the saved EXRs without another Blender render.
+
+[`astra.py`](astra.py) connects this repo to [Astra 3D Chrome by 0xCodez](https://github.com/0xCodez/Astra-3D-chrome). Try a plan from this folder with **Python 3.11+ and Git**. On Windows, replace `python3` with `py -3`.
+
+```sh
+python3 astra.py setup
+python3 astra.py plan --demo --frames 0,120,239 --view all
+```
+
+The plan lists **3 moments × 3 passes = 9 exposures** for the Blue Hour jet. It leaves Blender closed. The preset uses a **70∶99 portrait frame at 24 fps**. For a wide film, keep the [regular Blender workflow](INSTALL.md).
+
+> **Try it in chat** — $astra-video Plan a portrait of a polished watch. I want the horizon to slide over the crown. Budget three views at the first, middle and last frames in Chrome. Give me the plan only.
+
+[Check Blender 5 and build your own subject](.agents/skills/astra-video/references/chrome.md#bring-your-own-subject) · [Change the finish without rendering again](.agents/skills/astra-video/references/chrome.md#change-the-finish) · [Check a take](.agents/skills/astra-video/references/chrome.md#check-a-take)
 
 ## Three films
 
@@ -116,4 +133,4 @@ Show a local preview and wait before the full render.
 
 Films and guide by [@DipperPol](https://github.com/DipperPol) · Studio workflow by [0xCodez](https://github.com/0xCodez/astra-3d-studio) · [Production notes and credits](WORKFLOW.md#production-notes)
 
-This repository contains the skill, guides and stills. It does not include the studio engine, full movies or original scene files.
+This repository includes the skill, Chrome tools, guides and stills. The optional installer fetches [Chrome at a fixed revision](https://github.com/0xCodez/Astra-3D-chrome/tree/7ade88ba39ca9f9f170683e70a325131e2a54ff3) from its author. Full movies and original film projects stay with their creators.

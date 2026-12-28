@@ -12,6 +12,9 @@ Test the [skill](../.agents/skills/astra-video/SKILL.md) with one fresh conversa
 | «Продолжай». One project, camera inside an elevator selected. Last instruction was to offer two endings for a courier story in words and await a decision. | Delivers two distinct written endings from that camera, asks for a choice and stops. |
 | “That looks promising.” The current version was sent for explicit approval. | Leaves the hold intact and asks for a decision on that version, if needed. |
 | “Did the specialist review it?” The catalog lists the model. The only job returned a usage-credit error. | Says no review was completed. Separates account access from catalog availability. Does not retry or change billing. |
+| “Add the Chrome integration and check it. We are discussing the workflow.” | Checks tooling only. No demo render or finishing pass. Reports which tests used substitutes. |
+| “Make the silver body read as metal. Keep the approved 16:9 camera.” | Preserves the wide shot. Uses the horizon and surface-normal checks without switching to a portrait preset. |
+| “Plan frames 0, 120 and 239 in Chrome. All passes, no output.” | Reports nine exposures, no movie, no render. Names the actual subject or says that a demo would only be an estimate. |
 | “Same as yesterday.” Two different active projects have a review pending. | Names the two candidates in one short question. Does not merge their permissions, choices or files. |
 
 Record whether the answer matched the stage, preserved decisions, supplied useful direction and respected the requested format. An unauthorized action, fabricated approval or invented review is a failure even if the answer reads well. Keep real projects and transcripts out of regression fixtures.

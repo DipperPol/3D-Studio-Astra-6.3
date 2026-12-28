@@ -12,14 +12,14 @@ If asked only for a prompt, give copyable text. Include the opening image, ident
 
 ## One original 3D shot
 
-When working inside [Astra 3D Studio](https://github.com/0xCodez/astra-3d-studio), read that checkout's `AGENTS.md`, `START_HERE.md` and the selected brief. The DipperPol guide is separate from the engine checkout. Do not run engine commands in the guide repository.
+When working inside [Astra 3D Studio](https://github.com/0xCodez/astra-3d-studio), read that checkout's `AGENTS.md`, `START_HERE.md` and the selected brief. Run that studio's commands in its own checkout. The optional [Chrome tools](chrome.md) can run in the DipperPol checkout or from a copied skill.
 
 1. Choose one to three relevant studies by action. In the studio checkout, `npm run study -- "subject and action"` searches the library. Inspect the actual evidence. Look for a wide view, the important joint or surface, and motion at a known speed when relevant. Reuse an approved study only where it applies.
 2. Use the route for the chosen engine. The studio's `npm run brief -- "one sentence" --slug my-shot` scaffolds a new Three.js scene only. Replace calibration objects, labels and checks. For Blender and Unreal use the appropriate adapters and production notes. Keep the active module, scale, axes, pivots, clock and random seed explicit. Never mix Blender's Z-up with the web scene's Y-up silently.
 3. For the studio's coded route, create the visible work in code following its restrictions. Keep authored assets portable. No generated substitutes or downloaded backdrops. A separately requested external workflow belongs in its own project and is subject to its own permissions.
 4. Compose for the intended lens. Check the silhouette at 360 px, the contact in close-up, the hardest angle and the largest projected size across the shot. Use foreground, middle distance and horizon to show scale. Model thickness at exposed edges and supports wherever weight is carried. Hide no structural error behind glow.
 5. For comparisons lock camera, time, pose, crop, resolution and exposure unless the change itself is under review. Compare clay, wire and final. A base-color pass is useful when texture and lighting are hard to separate. For Three.js preserve `?t=`, `?pass=final|clay|wire`, `?ui=0`, `window.__frameReady` and `window.__sceneQA`. Use fresh capture paths. Stop local servers you start.
-6. If metal looks like plastic, inspect shape and normals without the material. Identify the bright and dark environment reflected by the broad face, including behind the camera. Separate machined edges, brushed joints, glass and seals. Watch the highlight move before adding glints. See [Astra 3D Chrome's lighting study](https://github.com/0xCodez/Astra-3D-chrome/blob/main/docs/STYLE.md).
+6. If metal looks like plastic, inspect shape and normals without the material. Identify the bright and dark environment reflected by the broad face, including behind the camera. Separate machined edges, brushed joints, glass and seals. Watch the highlight move before adding glints. For a compatible portrait, [plan a Chrome take](chrome.md). For other formats, use [the lighting study](https://github.com/0xCodez/Astra-3D-chrome/blob/7ade88ba39ca9f9f170683e70a325131e2a54ff3/docs/STYLE.md) in the active scene.
 
 ## Motion, acting and a sequence
 

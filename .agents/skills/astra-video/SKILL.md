@@ -1,6 +1,6 @@
 ---
 name: astra-video
-description: "Plan or resume a video project from a sentence or voice note. Use for a video brief, story, reference breakdown, shot list, production workflow, prompt, commissioned film, existing edit or review. Для нового ролика, разбора процесса, сценария, правки и продолжения видео. Match the requested stage before making media."
+description: "Plan or resume a video project from a sentence or voice note. Use for a video brief, story, reference breakdown, shot list, production workflow, prompt, commissioned film, existing edit, review or Astra 3D Chrome for Blender. Для нового ролика, разбора процесса, сценария, правки, отражений на металле в Blender и продолжения видео. Match the requested stage before making media."
 ---
 
 # Astra Video
@@ -59,6 +59,12 @@ Default to **Balance / Баланс**. The lead, normally GPT‑6.3 Astra in thi
 - Haiku 5.5 can locate independent primary sources. Sonnet 5.6 can check technical inputs and write isolated utility code. Opus 5.6 is useful for difficult motion, anatomy or engineering. Reserve Fable 5.2 for consequential creative choices and blind reviews when available.
 - Economy / Эконом usually means solo. Maximum / Максимум means all useful roles. Neither mode grants paid access. Skip an assignment without a distinct output or permission.
 - Use [handoffs and access checks](references/team.md) when dividing work or diagnosing a model. Never claim a model took part based on a catalog entry. Report an unavailable requested model and label self-review. Do not silently substitute another model.
+
+### Chrome for Blender
+
+For Astra 3D Chrome, polished metal or mirror reflections, consult the [Chrome guide](references/chrome.md). Check the requested aspect ratio, clock and subject before selecting this tool. It uses 70∶99 portrait at 24 fps. For a wide film or a different clock, keep the approved format and apply the lighting principles in the active scene. A browser question about Google Chrome belongs to the browser workflow.
+
+For a tooling request, use only the requested setup, diagnostics or written plan. With a copied skill, run `python3 -IB "<skill-directory>/scripts/chrome"` from the selected workspace. Show what the plan actually covers and flag a calibration model. An installed engine, a saved take or an estimate gives no authority to make media. `render` and `finish` both make media. Use them only within the commission. Keep new takes separate, verify the recorded passes and inspect actual frames before making a visual claim.
 
 ## 6. Only for commissioned media
 

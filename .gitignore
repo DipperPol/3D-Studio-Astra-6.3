@@ -8,3 +8,8 @@ decision.json
 .env
 .env.*
 .DS_Store
+
+# Local Python runs
+__pycache__/
+*.py[cod]
+.venv/

@@ -16,7 +16,7 @@ You can answer in one message. “Suspense. Wide. I like the light at 00:08 in m
 
 1. Open this checkout in a client that reads `.agents/skills/`. To use it in another project, copy the entire [astra-video directory](.agents/skills/astra-video) into that project's `.agents/skills/`. Keep existing project instructions and compare any previous installation before replacing it. The [Codex skills guide](https://learn.chatgpt.com/docs/build-skills) covers discovery.
 2. Start a fresh chat and invoke `$astra-video`. If the client does not list local skills, ask it to read `.agents/skills/astra-video/SKILL.md` and follow the instructions.
-3. For an original studio shot, work in the separate [0xCodez Astra 3D Studio checkout](https://github.com/0xCodez/astra-3d-studio). This repository provides the guides, a reusable skill and film stills. The studio engine and original film project files are separate.
+3. For the general [0xCodez Astra 3D Studio workflow](https://github.com/0xCodez/astra-3d-studio), open its own checkout. For a portrait of polished metal, the [Chrome tools](.agents/skills/astra-video/references/chrome.md) work from this repo or a copied skill. Keep the requested aspect ratio and time base.
 
 No renderer or paid service is needed to discuss an idea. [The optional decision log](.agents/skills/astra-video/references/memory.md) uses Node.js built-ins. The same fields can live in an existing handoff document.
 
@@ -29,6 +29,7 @@ No renderer or paid service is needed to discuss an idea. [The optional decision
 | A reference breakdown | A specific observation at a specific time, a decision and a way to test it. |
 | A prompt to run yourself | The requested prompt, ready to copy. |
 | A first look | A proposed test of the biggest risk, followed by the agreed sample when commissioned. |
+| A Chrome plan | The subject, frame numbers, resolution, pass count and an estimate if timing data exists. Render only when requested. |
 | A local edit | The selected version with only the requested change. Keep the source and verify both sides of the edit. |
 | A continuation | The last decision, what stays fixed, what changed and the next open question. |
 
@@ -68,3 +69,5 @@ The core [Blender exercise](INSTALL.md#4-build-your-first-shot) uses a local sce
 Try the [first-reply scenarios](tests/behavior.md) in separate conversations to check the intake, stopping points and recovery.
 
 From this repository, run `node --test tests/cut.test.mjs` with a current Node.js LTS release. [The tests](tests/cut.test.mjs) use temporary text fixtures. They exercise planning boundaries, conflicting saves, partial decisions, approvals, changed evidence and recovery. No media or external services are involved.
+
+For Chrome, run `python3 astra.py setup` once, then `python3 -m unittest discover -s tests -p test_chrome.py`. The [Python tests](tests/test_chrome.py) check the pinned driver with text fixtures. They replace Blender, image processing and downloads with test doubles. `python3 astra.py doctor --deep` checks the real local tools without rendering.
