@@ -1,4 +1,4 @@
-<a href="README.md"><img src="assets/cover.png" width="100%" alt="Astra 6.3 in Motion. A traveller walks beneath a stone bridge in the clouds."></a>
+<a href="README.md"><img src="assets/cover.png" width="100%" alt="3D Studio, Astra 6.3 by DipperPol. Three scenes from Tetherfall, Between Ticks and Whitevale."></a>
 
 # From install to your first five seconds
 
@@ -49,6 +49,8 @@ cd astra-3d-studio
 Prefer a ZIP? [Download the studio](https://github.com/0xCodez/astra-3d-studio/archive/refs/heads/main.zip), extract it and open a terminal in the folder containing `AGENTS.md`, `START_HERE.md` and `adapters/`. You can skip Git this way.
 
 Keep this terminal open. Add **that same folder** as a local project in T3 Code. The [studio's web interface](https://github.com/0xCodez/astra-3d-studio/blob/main/START_HERE.md) has its own Node.js setup. The Blender steps here run directly.
+
+If you want to use `$astra-video` in the studio, copy the [astra-video folder](.agents/skills/astra-video) from this guide into the studio’s `.agents/skills/` directory, alongside its own skills. Start a fresh chat. The prompts below also work on their own.
 
 ## 3. Check Blender
 
@@ -157,6 +159,6 @@ ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate,nb_fr
 | FFmpeg cannot find the sequence | Check that the current folder contains `mix.wav` and `frames/0001.png`. Look for missing numbers or an extra filename prefix. |
 | The first cut feels rushed | Preserve the full second of mesh and the full second of colour. Keep moving throughout both holds. |
 
-**Ready for a bigger shot?** Render to a fresh folder at 2560 × 1440. In Whitevale each step took 15 frames at 96 BPM. I could cut every eight steps, exactly five seconds apart. [See the four locations and copy the general brief →](README.md#try-it-with-your-own-idea)
+**Ready for a bigger shot?** Render to a fresh folder at 2560 × 1440. In Whitevale each step took 15 frames at 96 BPM. I could cut every eight steps, exactly five seconds apart. [See the four locations](README.md#how-i-used-it-in-whitevale) · [Copy the general brief](README.md#try-it-with-your-own-idea)
 
 *Checked on macOS with Blender 5.3.1, [Astra 3D Studio](https://github.com/0xCodez/astra-3d-studio/tree/1d816abe0d856c2ac40818a4912c6ee3f1b3d5f7) and FFmpeg 8.1.1. The checks covered loading the Blender adapter and encoding 120 existing Whitevale frames with audio. The Windows commands are provided for PowerShell and haven't been run on a Windows machine.*

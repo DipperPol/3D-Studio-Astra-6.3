@@ -1,6 +1,6 @@
 # Astra Video · Start with a sentence
 
-[По-русски](WORKFLOW.ru.md) · [Open the skill](.agents/skills/astra-video/SKILL.md) · [Whitevale breakdown](README.md#how-i-used-it-in-whitevale) · [Blender setup](INSTALL.md)
+[Back to the studio](README.md) · [Open the skill](.agents/skills/astra-video/SKILL.md) · [Three films](README.md#three-films) · [Blender setup](INSTALL.md)
 
 Give the lead one sentence or a voice note. You can start before you have a story, references or a production method.
 
@@ -16,7 +16,7 @@ You can answer in one message. “Suspense. Wide. I like the light at 00:08 in m
 
 1. Open this checkout in a client that reads `.agents/skills/`. To use it in another project, copy the entire [astra-video directory](.agents/skills/astra-video) into that project's `.agents/skills/`. Keep existing project instructions and compare any previous installation before replacing it. The [Codex skills guide](https://learn.chatgpt.com/docs/build-skills) covers discovery.
 2. Start a fresh chat and invoke `$astra-video`. If the client does not list local skills, ask it to read `.agents/skills/astra-video/SKILL.md` and follow the instructions.
-3. For an original studio shot, work in the separate [0xCodez Astra 3D Studio checkout](https://github.com/0xCodez/astra-3d-studio). This repository provides a guide, a reusable skill and an example. It does not contain the studio engine or the original Whitevale scenes.
+3. For an original studio shot, work in the separate [0xCodez Astra 3D Studio checkout](https://github.com/0xCodez/astra-3d-studio). This repository provides the guides, a reusable skill and film stills. The studio engine and original film project files are separate.
 
 No renderer or paid service is needed to discuss an idea. [The optional decision log](.agents/skills/astra-video/references/memory.md) uses Node.js built-ins. The same fields can live in an existing handoff document.
 
@@ -44,6 +44,16 @@ When you know the details, add the audience, intended feeling, first action, las
 One lead owns the overall film. In the example team, Astra leads, Haiku finds sources, Sonnet checks technical inputs, Opus investigates complex motion and Fable offers an independent creative review. Use available specialists for distinct questions. The selected engine and hardware render the frames. [Team and provider checks](.agents/skills/astra-video/references/team.md) · [Production methods](.agents/skills/astra-video/references/methods.md).
 
 For multi-stage work, keep `VIDEO.md` and its history with the project. On return, read the card alongside the source brief and latest decisions. Keep private notes outside the public skill. Transfer authorized sources and project records separately when changing devices.
+
+## Production notes
+
+The [three scene studies](README.md#three-films) use stills from finished work by [DipperPol](https://github.com/DipperPol). The short briefs on the front page are examples you can adapt. Each film used a different mix of tools.
+
+- **Between Ticks** — The tram, city and clockwork were built in Blender. The cut also used selected cabin, hand and atmosphere elements from Kling 4.5 Preview via Higgsfield. Sound supplied the score and effects.
+- **Tetherfall** — The suit and drone started as Tripo H3.5 meshes. Astra assembled the scene and animated the rescue in Blender. Claude Opus reviewed movement and staging. Blender Cycles rendered the frames on a rented GPU.
+- **Whitevale** — Each location follows one five-second timing pattern. I used Blender Cycles on an NVIDIA L40S through Higgsfield, then combined frames and audio with FFmpeg.
+
+The core [Blender exercise](INSTALL.md#4-build-your-first-shot) uses a local scene. Extra models, external footage and cloud hardware depend on the project. Tool marks identify the software used across these projects. Their owners have no sponsorship role in this guide.
 
 ## Why this order
 
