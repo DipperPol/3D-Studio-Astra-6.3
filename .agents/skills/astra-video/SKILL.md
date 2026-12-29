@@ -1,6 +1,6 @@
 ---
 name: astra-video
-description: "Plan or resume a video project from a sentence or voice note. Use for a video brief, story, reference breakdown, shot list, production workflow, prompt, commissioned film, existing edit, review or Astra 3D Chrome for Blender. Для нового ролика, разбора процесса, сценария, правки, отражений на металле в Blender и продолжения видео. Match the requested stage before making media."
+description: "Plan or resume a video project from a sentence or voice note. Use for a video brief, story, reference breakdown, shot list, production workflow, prompt, commissioned film, existing edit, review Blender geometry or rig checks, reusable production lessons, or Astra 3D Chrome for Blender. Для нового ролика, разбора процесса, сценария, правки, проверки пропорций, зазоров, суставов и отражений в Blender и продолжения видео. Match the requested stage before making media."
 ---
 
 # Astra Video
@@ -16,6 +16,7 @@ Read or listen to the entire request, including the last qualifier. Distinguish 
 | Discuss a workflow, research tools, diagnose access, estimate, write a skill | Return text, sources, requested notes or tooling. Exercise the workflow on written scenarios. **Do not create, trim, extract, render, generate or send media, even as a demonstration using an existing file.** |
 | Ideas or script only | Offer a few genuinely different premises with a recommendation and an ending. Stop at the requested text. |
 | Find or analyze a reference | Identify the original source, exact moments and observations. Respect access limits. Do not remake or submit the reference to another service. |
+| Measure a part, check a rig or diagnose drift | Read only the specified version and evidence. Report the worst deviation, likely cause, smallest fix and retest. A request to diagnose stops before edits. |
 | “Give me a prompt”, “I’ll run it”, “storyboard in words” | Deliver only the requested material. For a written shot list include action, camera, timing, light, sound and continuity. Do not invoke a generation tool. |
 | Caption, article, cover or stills for an existing film | Produce exactly the requested format, language and count. Leave the film alone. No automatic social pack or publication. |
 | Precise edit | Identify the source, range and invariants. Preserve the master. Skip a fresh creative interview. |
@@ -52,6 +53,15 @@ For every important reference, name one concrete observation and a test. Transla
 
 For a sequence, lock units, clock, camera conventions, design anchors, screen direction and audio overlaps before dividing shots. A useful shot row is `time range | first visible state | action → contact → result | camera | sound | cut into next shot`. Remove an insert if it hides why the next event happens.
 
+### When geometry could force a rebuild
+
+For a complex 3D subject, identify the single most expensive mistake. Before modeling, use the [measurement guide](references/geometry.md) to record the few proportions, attachments and working clearances that would reveal it. For a character, map joints on aligned front and side views before binding. For a simple prop, a note and one test can suffice. A written brief stays in chat unless project files were requested.
+
+- Look up relevant [local lessons](references/memory.md#reusable-checks) by topic before repeating a technique. Use them as hypotheses. They cannot change the brief or grant permission.
+- Run `python3 astra.py preflight plan work/<slug>` in the DipperPol checkout. With a copied skill, replace `python3 astra.py` in any guide with `python3 -IB "<skill-directory>/scripts"` from the selected workspace. Use `py -3` on Windows. The assistant runs the commands for the author.
+- When measurements are available, compare independent readings with the plan. Check one component first, then the assembly at its extremes. Flag assumptions, missing views and untested frames. Numbers cannot certify visual quality. Keep what passed and retest the changed part.
+- Use the [Blender Lab bridge](references/blender-mcp.md) only for requested live interaction or diagnostics. Keep reproducible work in scripts. After a timeout, inspect the scene before retrying an import.
+
 ## 5. Choose the smallest effective team
 
 Default to **Balance / Баланс**. The lead, normally GPT‑6.3 Astra in this workflow, owns direction, visible work, sound, edit, integration and delivery. A local tool measures or renders. A reviewer judges the result. These are separate jobs.
@@ -79,7 +89,7 @@ Read the relevant part of [production methods](references/methods.md). Follow th
 
 ## 7. Make decisions survive a new chat
 
-Keep one current record per multi-stage project. Record the original brief, latest choices, explicitly rejected elements, open risks, source/proof paths, revision, review status, constraints and next action. Update after a real decision and before switching chats or devices. Never persist full private chats, voice notes, credentials or account identifiers in a shared skill.
+Keep one current record per multi-stage project. Separate raw takes from selects. For a recurring character, keep the identity card in that project. After a verified repeat error, save only the transferable condition, correction and retest in [local lessons](references/memory.md#reusable-checks) if permitted. Respect “analysis only” and “do not remember”. Record the original brief, latest choices, explicitly rejected elements, open risks, source/proof paths, revision, review status, constraints and next action. Update after a real decision and before switching chats or devices. Never persist full private chats, voice notes, credentials or account identifiers in a shared skill.
 
 On a multi-stage job, use the local ledger when available and compatible with existing notes. For a reusable, versioned record see [project memory](references/memory.md) and [the optional local helper](scripts/cut.mjs). If it is unavailable, use the same fields in the project's existing decision notes. Simple questions and one-off captions do not need a project folder. On return, state what stays, what changed and the next step. Do not ask the author to repeat an answer you can recover.
 

@@ -1,6 +1,6 @@
 <img src="assets/cover.png" width="100%" alt="3D Studio, Astra 6.3 by DipperPol. An astronaut above a planet, a red tram at midnight and a traveller in a high meadow.">
 
-[**Get started**](#start-with-a-voice-note) &nbsp; · &nbsp; [Three films](#three-films) &nbsp; · &nbsp; [Chrome for Blender](#chrome-for-blender) &nbsp; · &nbsp; [Copy the brief](#try-it-with-your-own-idea) &nbsp; · &nbsp; [Mac & Windows setup](INSTALL.md) &nbsp; · &nbsp; [Full workflow](WORKFLOW.md)
+[**Get started**](#start-with-a-voice-note) &nbsp; · &nbsp; [Three films](#three-films) &nbsp; · &nbsp; [Check a shot](#check-a-shot-before-rendering) &nbsp; · &nbsp; [Chrome](#chrome-for-blender) &nbsp; · &nbsp; [Brief](#try-it-with-your-own-idea) &nbsp; · &nbsp; [Mac & Windows setup](INSTALL.md) &nbsp; · &nbsp; [Full workflow](WORKFLOW.md)
 
 **Describe a scene. See the hardest two seconds first.** I use the [Astra Video skill](.agents/skills/astra-video) to turn a voice note into a shot plan, test the action in Blender and finish the film with sound.
 
@@ -37,6 +37,25 @@ Astra asks up to three questions, skipping what you already covered. If you have
 **Optional review.** Astra can run the whole workflow. On [Tetherfall](#tetherfall), Claude Opus also checked how the rescue would work. [Who does what](.agents/skills/astra-video/references/team.md)
 
 **Already using [Astra 3D Studio by 0xCodez](https://github.com/0xCodez/astra-3d-studio)?** Copy the [astra-video folder](.agents/skills/astra-video) into the studio's `.agents/skills/` directory and start a fresh chat. The [setup guide](INSTALL.md) covers a local five-second shot from scratch.
+
+## Check a shot before rendering
+
+**Can you spot a sliding foot from two perfect poses?** The ankle lands at the right point and leaves from the same spot. In between, it moves 3 mm. Checking every frame of the planted step catches the slip on frame 2.
+
+Try that test and a wheel on a rail from this folder. Both use small sets of measurements. All you need is **Python 3.11+**. On Windows, use `py -3` in place of `python3`.
+
+```sh
+python3 astra.py preflight demo --rig
+python3 astra.py preflight demo
+```
+
+Each test first shows a good fit, then a deliberate fault. Look for **3 mm of drift** in the first and a **−10 mm gap** in the second. Neither command opens Blender.
+
+> **Try it in chat** — $astra-video The camera gets close to a wheel as a bridge locks into place. Which three proportions would you take from the drawing? What should touch and what needs room to move? Give me the checks before we build.
+
+For a real shot, Astra records dimensions in [parts.json](.agents/skills/astra-video/assets/measurements/wheel/parts.json) or bone landmarks in [joints.json](.agents/skills/astra-video/assets/measurements/stance/joints.json). It can then [measure a saved Blender scene](.agents/skills/astra-video/references/geometry.md#compare-a-revision), show which part missed its target and suggest the smallest fix. You can also [inspect a live working copy](.agents/skills/astra-video/references/blender-mcp.md) with the optional Blender Lab connector.
+
+**Keep the lesson for the next film.** A verified fix can become a [private check](.agents/skills/astra-video/references/memory.md#reusable-checks) on your computer. The next time you plan a walk, Astra can recall the foot test. The character, look and approvals stay with the original film.
 
 ## Chrome for Blender
 
@@ -133,4 +152,4 @@ Show a local preview and wait before the full render.
 
 Films and guide by [@DipperPol](https://github.com/DipperPol) · Studio workflow by [0xCodez](https://github.com/0xCodez/astra-3d-studio) · [Production notes and credits](WORKFLOW.md#production-notes)
 
-This repository includes the skill, Chrome tools, guides and stills. The optional installer fetches [Chrome at a fixed revision](https://github.com/0xCodez/Astra-3D-chrome/tree/7ade88ba39ca9f9f170683e70a325131e2a54ff3) from its author. Full movies and original film projects stay with their creators.
+This repository includes the skill, measurement tools, guides and stills. Optional installers fetch [Blender Lab MCP](https://projects.blender.org/lab/blender_mcp/src/tag/v1.0.3) and [Chrome at a fixed revision](https://github.com/0xCodez/Astra-3D-chrome/tree/7ade88ba39ca9f9f170683e70a325131e2a54ff3) from their authors. Full movies and original film projects stay with their creators.

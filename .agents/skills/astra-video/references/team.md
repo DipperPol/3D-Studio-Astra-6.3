@@ -28,7 +28,11 @@ Prefer the actual source over a search snippet. Keep uploads, prompts and privat
 - **P3** adds polish. Preserve timing and approved features.
 - **Unverified** identifies missing evidence. A still is insufficient to judge a moving cut. An audio stream is insufficient to confirm what was heard.
 
-Return one list, each item with owner, version, range, observation, change and retest. Check the corrected interval and neighboring shots. When using the 0xCodez studio, respect its three-round limit per shot. A new review of the same version without a new question adds little.
+Combine duplicates. Lead with up to five fixes ranked by impact. Keep every unresolved P1 visible, including any beyond the first five. Give the owner, revision, exact frame or range, observation with a measured deviation where possible, narrow change and retest. Distinguish a measurement from a viewer's judgment.
+
+> P2 · rig · take 03, frames 1–3. The supporting ankle moves 3 mm at frame 2 against a 1 mm limit. Check the foot target in world space. Repeat all three samples and verify the sole in the delivery view.
+
+Check the corrected interval and neighboring shots. When using the 0xCodez studio, respect its three-round limit per shot. A new review of the same version without a new question adds little.
 
 ## Provider check
 

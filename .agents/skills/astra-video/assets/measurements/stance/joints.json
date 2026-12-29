@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "frame": 1,
+  "armature": "Rig",
+  "joints": {
+    "ankle": {
+      "bone": "Shin.L",
+      "end": "tail",
+      "source": "Front and side grids, world origin on floor",
+      "rest_mm": [
+        50,
+        0,
+        85
+      ],
+      "tolerance_mm": 2
+    }
+  },
+  "holds": [
+    {
+      "joint": "ankle",
+      "start": 1,
+      "end": 3,
+      "max_drift_mm": 1
+    }
+  ]
+}

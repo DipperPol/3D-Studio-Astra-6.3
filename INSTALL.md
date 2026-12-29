@@ -54,6 +54,17 @@ Keep this terminal open. Add **that same folder** as a local project in T3 Code.
 
 If you want to use `$astra-video` in the studio, copy the [astra-video folder](.agents/skills/astra-video) from this guide into the studio’s `.agents/skills/` directory, alongside its own skills. Start a fresh chat. The prompts below also work on their own.
 
+### Optional checks for the copied skill
+
+With Python 3.11+ you can check the installation before opening Blender. Run this from the studio folder after copying the entire skill. Use `py -3` on Windows.
+
+```sh
+python3 -IB .agents/skills/astra-video/scripts preflight demo
+python3 -IB .agents/skills/astra-video/scripts preflight demo --rig
+```
+
+Look for `Demo passed` after each intentional fault. The first example catches a wheel that extends 10 mm below the rail. The second catches 3 mm of ankle drift. In the DipperPol checkout the same commands start with `python3 astra.py`. The [measurement guide](.agents/skills/astra-video/references/geometry.md) shows how to check a local scene. [Blender Lab MCP](.agents/skills/astra-video/references/blender-mcp.md) is optional for live inspection. The full connector allows Python execution, so enable it only for a trusted session.
+
 ## 3. Check Blender
 
 Run the block for your system from the studio folder. It checks Cycles and loads the studio's Blender adapter. The final `--help` stops before rendering.

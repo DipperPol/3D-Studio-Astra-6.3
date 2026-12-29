@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "frame": 1,
+  "parts": {
+    "rail": {
+      "object": "Rail",
+      "source": "Rail specification",
+      "size_mm": {
+        "z": 100
+      },
+      "tolerance_mm": 0.1
+    },
+    "wheel": {
+      "object": "WheelTread",
+      "source": "Nominal tread diameter from front elevation",
+      "size_mm": {
+        "x": 840,
+        "z": 840
+      },
+      "tolerance_mm": 0.5
+    }
+  },
+  "fits": [
+    {
+      "a": "rail",
+      "b": "wheel",
+      "axis": "z",
+      "gap_mm": [
+        -0.1,
+        0.1
+      ]
+    }
+  ],
+  "ratios": [
+    {
+      "view": "front",
+      "source": "Straight-on elevation, tread diameter relative to rail height",
+      "numerator": "wheel.z",
+      "denominator": "rail.z",
+      "reference_px": [
+        420,
+        50
+      ],
+      "tolerance_pct": 1
+    }
+  ]
+}
